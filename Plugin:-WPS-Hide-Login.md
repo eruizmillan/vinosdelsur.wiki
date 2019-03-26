@@ -1,0 +1,1 @@
+Plugin: WPS Hide Login
